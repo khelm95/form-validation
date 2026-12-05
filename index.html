@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Contact Me</h1>
+        <p>I'd love to hear from you!</p>
+
+        <form id="contactForm" novalidate>
+
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name"
+                placeholder="Enter your name" required
+                aria-describedby="nameError">
+            <span class="error" id="nameError" aria-live="polite"></span>
+
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required
+                aria-describedby="emailError">
+            <span class="error" id="emailError" aria-live="polite"></span>
+
+            <label for="subject">Subject *</label>
+            <input type="text" id="subject" name="subject"
+                placeholder="Enter a subject" required
+                aria-describedby="subjectError">
+            <span class="error" id="subjectError" aria-live="polite"></span>
+
+            <label for="message">Message *</label>
+            <textarea id="message" name="message"
+                placeholder="Write your message here..." required
+                aria-describedby="messageError"></textarea>
+            <span class="error" id="messageError" aria-live="polite"></span>
+
+            <button type="submit">Submit Message</button>
+
+            <p id="successMessage" role="status"></p>
+
+        </form>
+
+        <section class="inspiration">
+            <h2>A Little Inspiration</h2>
+            <p id="advice" aria-live="polite">Click below for a little inspiration!</p>
+            <button type="button" id="adviceButton">Get New Advice</button>
+        </section>
+
+    </main>
+
+</body>
+</html>

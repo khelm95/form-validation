@@ -1,0 +1,128 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3edf9;
+    color: #49345f;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 550px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #593780;
+}
+
+.container > p {
+    text-align: center;
+    color: #6b587e;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9681b0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    background-color: #fcfaff;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #7953a8;
+    border-color: #7953a8;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.error {
+    color: #b42318;
+    font-size: 14px;
+    min-height: 20px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border: 2px solid #b42318;
+}
+
+button {
+    background-color: #7953a8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #593780;
+}
+
+button:focus-visible {
+    outline: 3px solid #49345f;
+    outline-offset: 3px;
+}
+
+#successMessage {
+    color: #237a45;
+    text-align: center;
+    font-weight: bold;
+}
+
+.inspiration {
+    text-align: center;
+    border-top: 1px solid #d4c3e6;
+    margin-top: 20px;
+    padding-top: 15px;
+}
+
+#advice {
+    font-style: italic;
+    line-height: 1.6;
+}
+
+#adviceButton {
+    background-color: #e8dcf5;
+    color: #593780;
+}
+
+#adviceButton:hover {
+    background-color: #d4c3e6;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+}
